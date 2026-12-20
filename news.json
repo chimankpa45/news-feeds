@@ -1,36 +1,18 @@
 {
-  "fetched_at": 1797731046.9244964,
+  "fetched_at": 1797748653.6636682,
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
-      "date": "2026-12-15T08:30:00-05:00",
+      "date": "2026-12-23T08:30:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "Core PPI m/m"
+      "title": "Core PCE Price Index m/m"
     },
     {
-      "date": "2026-12-15T08:30:00-05:00",
+      "date": "2026-12-23T08:30:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "PPI m/m"
-    },
-    {
-      "date": "2026-12-15T13:15:00-05:00",
-      "country": "USD",
-      "impact": "Low",
-      "title": "FOMC Member Williams Speaks"
-    },
-    {
-      "date": "2026-12-16T08:30:00-05:00",
-      "country": "USD",
-      "impact": "High",
-      "title": "Core Retail Sales m/m"
-    },
-    {
-      "date": "2026-12-16T08:30:00-05:00",
-      "country": "USD",
-      "impact": "High",
-      "title": "Retail Sales m/m"
+      "title": "Final GDP q/q"
     }
   ]
 }
